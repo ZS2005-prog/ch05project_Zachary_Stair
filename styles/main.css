@@ -1,0 +1,7 @@
+/* Zachary Stair October 6, 2025 */
+.required {
+    border-color: red;
+}
+.invalid-field {
+    border: 2px yellow
+}

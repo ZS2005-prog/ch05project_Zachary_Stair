@@ -1,0 +1,35 @@
+<!--Zachary Stair, October 6 2025-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zachary Stair</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/form-validation.js"></script>
+</head>
+<body>
+   <h1>Validating html forms</h1> 
+   <nav>
+    <ul>
+        <li></li>
+    </ul>
+   </nav>
+   <Main>
+    <h2>Contact Form</h2>
+    <form>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required class="required"><br>
+        <label for="text">Text:</label><br>
+        <input type="text" id="text" name="text" required class="required"><br>
+        <label for="dropdown">Dropdown</label><br>
+        <select id="dropdown" name="down" required class="required">
+            <option value="option1">Option 1</option>
+            <option value="option2">Option 2</option>
+        </select>
+    </form>
+    <span id="missing-count"></span>
+    <input type="button" value="Submit">
+   </Main>
+</body>
+</html>
